@@ -65,7 +65,7 @@ A complete, self-contained **statevector quantum circuit simulator** built from 
 ## How to Run
 
 ### Option 1: Google Colab (Recommended)
-1. Click **[Open in Google Colab](https://colab.research.google.com/drive/1nPf6SsUChIh7wIERMsDeQpHDJyzshbQt?usp=sharing)**.
+1. Click **[Open in Google Colab](https://colab.research.google.com/drive/10sCGr2j-mUERiY-02kQyNHPfc0qeRa0R?usp=sharing)**.
 2. Click **Runtime → Run all**.
 3. Cell 1 installs `qiskit` quietly for validation only; `numpy`, `matplotlib`, and `tracemalloc` are built in / preinstalled.
 
