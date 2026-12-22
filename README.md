@@ -12,7 +12,7 @@ A complete, self-contained **statevector quantum circuit simulator** built from 
 
 ## Repository Contents
 
-- [`Statevector Quantum Simulator.ipynb`](./Quantum_Circuit_Simulator_from_Scratch.ipynb) — Complete Google Colab notebook implementing all Project 18 features, explanations, verification, visualizations, and scaling benchmarks.
+- [`Statevector Quantum Simulator.ipynb`](./Statevector_Quantum_Simulator.ipynb) — Complete Google Colab notebook implementing all Project 18 features, explanations, verification, visualizations, and scaling benchmarks.
 - `[Statevector Quantum Simulator.pptx]` — 12-section project presentation covering problem statement, concepts, code, results, observations, limitations, and future scope.
 - `README.md` — Project overview, architecture, benchmark summary, how to run, and acknowledgments.
 
